@@ -1,0 +1,130 @@
+/* Main container styling */
+.main {
+    padding: 0rem 1rem;
+}
+
+/* Chat input styling */
+.stChatInput {
+    border-radius: 20px;
+    border: 2px solid #4CAF50;
+    padding: 10px;
+}
+
+/* Chat message styling */
+.stChatMessage {
+    padding: 1rem;
+    border-radius: 15px;
+    margin-bottom: 0.5rem;
+}
+
+/* User message */
+.stChatMessage[data-testid="user"] {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 20px 20px 5px 20px;
+    padding: 12px 18px;
+    max-width: 80%;
+    margin-left: auto;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Assistant message */
+.stChatMessage[data-testid="assistant"] {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    color: white;
+    border-radius: 20px 20px 20px 5px;
+    padding: 12px 18px;
+    max-width: 80%;
+    margin-right: auto;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Title styling */
+.title-container {
+    text-align: center;
+    padding: 1rem 0;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 15px;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.title-container h1 {
+    color: white;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 0;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.title-container p {
+    color: rgba(255,255,255,0.9);
+    margin: 0;
+    font-size: 1rem;
+}
+
+/* Status indicator */
+.status-indicator {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    background-color: #4CAF50;
+    border-radius: 50%;
+    animation: pulse 1.5s ease-in-out infinite;
+    margin-right: 8px;
+}
+
+@keyframes pulse {
+    0% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(1.2); }
+    100% { opacity: 1; transform: scale(1); }
+}
+
+/* Sidebar styling */
+.css-1d391kg {
+    background-color: #f8f9fa;
+}
+
+/* Button styling */
+.stButton > button {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 0.5rem 2rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.stButton > button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+/* Expander styling */
+.streamlit-expanderHeader {
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
