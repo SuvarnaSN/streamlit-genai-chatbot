@@ -34,10 +34,14 @@ A modern, interactive AI chatbot built with Streamlit and powered by Groq's high
 - Groq API Key ([Get it here](https://console.groq.com))
 - Git
 
-### Local Setup
+### Also access this app using 
+https://app-genai-chatbot-suv.streamlit.app/
 
+### Local Setup
 1. **Clone the repository**
 ```bash
 git clone https://github.com/yourusername/chatbot-groq.git
 cd chatbot-groq
 streamlit run chatbot.py
+
+
